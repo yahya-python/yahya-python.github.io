@@ -1,0 +1,20 @@
+{
+  "name": "مسار التركيز | 1 باك علوم رياضية",
+  "short_name": "مسار التركيز",
+  "description": "تطبيق تعليمي وتنظيمي لمؤقت الدراسة العلمي، إدارة المهام والامتحانات، والأصوات الطبيعية المدمجة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#08101d",
+  "theme_color": "#0f1a2d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
